@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "bc3cb741c6984a032d412f8208b79dd56a1707685b59fca5dc8cbc366dbce17f",
+  "bench": "variantcalling",
+  "provenance": {
+    "backend": "codex",
+    "cli_version": "codex-cli 0.175.0",
+    "context": "none",
+    "development_id": "20261212T154450993228_variantcalling_codex_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "85afacbe1664fef248f2da72de0c13a94bf044943a97e965fe7837e3e7f4ee21",
+    "mode": "agent",
+    "model": "gpt-rosalind-astra",
+    "prompt_sha256": "345a1be1bf33fc21e6970ba22afaae8d1afb16f034381943d13160e8bc310f74",
+    "reasoning_effort": "xhigh"
+  },
+  "schema_version": 1,
+  "software": "AuroraSmall"
+}
